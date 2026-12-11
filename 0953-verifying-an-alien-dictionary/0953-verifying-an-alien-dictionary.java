@@ -1,23 +1,23 @@
 class Solution {
     public boolean isAlienSorted(String[] words, String order) {
+        int n = words.length;
+        int m = order.length();
         LinkedHashMap<Character,Integer> map = new LinkedHashMap<>();
-        int n = order.length();
-        for (int i = 0;i<n;i++){
+        for (int i = 0;i<m;i++){
             map.put(order.charAt(i),i);
         }
-        int m = words.length;
-        for (int i = 0;i<m-1;i++){
-            String ch = words[i];
-            String c = words[i+1];
-            for (int j = 0;j<Math.min(ch.length(),c.length());j++){
-                if (ch.charAt(j)!=c.charAt(j)){
-                if (map.get(ch.charAt(j))>map.get(c.charAt(j))){
-                    return false;
-                }
-                break;
+        for (int i = 0;i<n-1;i++){
+            String word1 = words[i];
+            String word2 = words[i+1];
+            for (int j = 0;j<Math.min(word1.length(),word2.length());j++){
+                if (word1.charAt(j)!=word2.charAt(j)){
+                    if (map.get(word1.charAt(j))>map.get(word2.charAt(j))){
+                        return false;
+                    }
+                    break;
                 }
             }
-            if (ch.length()>c.length() && ch.startsWith(c)){
+            if (word1.length()>word2.length() && word1.startsWith(word2)){
                 return false;
             }
         }
