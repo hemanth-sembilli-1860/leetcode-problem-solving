@@ -1,19 +1,21 @@
 class Solution {
     public int getLeastFrequentDigit(int n) {
-        int freq[] = new int[10];
-        while (n>0){
+        int arr[] = new int[10];
+        while (n!=0){
             int dig = n%10;
-            freq[dig]++;
+            arr[dig]++;
             n = n/10;
         }
-        int min = 100;
-        int res = 0;
-        for (int i = 0;i<10;i++){
-            if (freq[i]>0 && freq[i]<min){
-                min = freq[i];
-                res = i;
+        int ans = Integer.MAX_VALUE;
+        for (int i = 0;i<arr.length;i++){
+            if (arr[i]>0)
+            ans = Math.min(ans,arr[i]);
+        }
+        for (int i = 0;i<arr.length;i++){
+            if (arr[i] == ans){
+                return i;
             }
         }
-        return res;
+        return -1;
     }
 }
