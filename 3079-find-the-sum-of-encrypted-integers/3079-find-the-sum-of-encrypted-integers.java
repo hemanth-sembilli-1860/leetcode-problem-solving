@@ -12,17 +12,18 @@ class Solution {
         return sum;
     }
     public static int encrypt(int x){
-        int max  = Integer.MIN_VALUE;
-        int len = String.valueOf(x).length();
+        int max  = 0;
+        int c = 0;
         while (x!=0){
             int dig = x%10;
             max = Math.max(max,dig);
             x = x/10;
+            c++;
         }
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0;i<len;i++){
-            sb.append(max);
+        int encrypted = 0;
+        while (c-- >0){
+            encrypted = encrypted*10+max;
         }
-        return Integer.parseInt(sb.toString());
+        return encrypted;
     }
 }
