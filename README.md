@@ -107,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2483-minimum-penalty-for-a-shop](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2486-append-characters-to-string-to-make-subsequence](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2486-append-characters-to-string-to-make-subsequence) |
 | [2785-sort-vowels-in-a-string](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2785-sort-vowels-in-a-string) |
+| [2788-split-strings-by-separator](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2788-split-strings-by-separator) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2942-find-words-containing-character) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
@@ -305,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2570-merge-two-2d-arrays-by-summing-values](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2570-merge-two-2d-arrays-by-summing-values) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2788-split-strings-by-separator](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2788-split-strings-by-separator) |
 | [2873-maximum-value-of-an-ordered-triplet-i](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2873-maximum-value-of-an-ordered-triplet-i) |
 | [2874-maximum-value-of-an-ordered-triplet-ii](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2874-maximum-value-of-an-ordered-triplet-ii) |
 | [2908-minimum-sum-of-mountain-triplets-i](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/2908-minimum-sum-of-mountain-triplets-i) |
