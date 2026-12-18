@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1106-parsing-a-boolean-expression](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1106-parsing-a-boolean-expression) |
 | [1108-defanging-an-ip-address](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1108-defanging-an-ip-address) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
+| [1309-decrypt-string-from-alphabet-to-integer-mapping](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1309-decrypt-string-from-alphabet-to-integer-mapping) |
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1360-number-of-days-between-two-dates](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1360-number-of-days-between-two-dates) |
 | [1513-number-of-substrings-with-only-1s](https://github.com/hemanth-sembilli-1860/leetcode-problem-solving/tree/master/1513-number-of-substrings-with-only-1s) |
